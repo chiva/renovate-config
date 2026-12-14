@@ -10,7 +10,8 @@
   "schedule": ["before 8am on monday"],
   "minimumReleaseAge": "3 days",
   "minimumReleaseAgeBehaviour": "timestamp-optional",
-  "prConcurrentLimit": 5,
+  "prHourlyLimit": 0,
+  "prConcurrentLimit": 10,
   "pre-commit": {
     "enabled": true
   },
