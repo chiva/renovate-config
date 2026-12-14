@@ -14,8 +14,8 @@
       "automerge": false
     },
     {
-      "description": "Companions pinned to what the harness's Home Assistant core requires (hassil and the intents come from the conversation integration's manifest): they move with the harness, by hand, never to their own latest release.",
-      "matchPackageNames": ["hassil", "home-assistant-intents"],
+      "description": "Companions pinned to what the harness's Home Assistant core requires (hassil and the intents come from the conversation integration's manifest, home-assistant-frontend from the frontend integration's): they move with the harness, by hand, never to their own latest release.",
+      "matchPackageNames": ["hassil", "home-assistant-intents", "home-assistant-frontend"],
       "enabled": false
     }
   ]
